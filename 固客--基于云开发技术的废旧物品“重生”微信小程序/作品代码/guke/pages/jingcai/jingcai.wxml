@@ -1,0 +1,63 @@
+<!--pages/jingcai/jingcai.wxml-->
+<view class="jc"> 
+  <view class="jc1">环保日历</view>
+  <view class="jc2">
+    <view class="jc2-1" style="position: relative; left: 0rpx; top: -24rpx">五月</view>
+    <view class="jc2-2" style="position: relative; left: 0rpx; top: -18rpx">May</view>
+  </view>
+  <view>
+    <view class="jc3" style="position: relative; left: 0rpx; top: -300rpx">4日</view>
+    <view class="jc4">
+      <view class="jc4-1" style="position: relative; left: 0rpx; top: -300rpx">今天是</view>
+      <view class="jc4-2" style="position: relative; left: 0rpx; top: -300rpx">五四青年节</view>
+    </view>
+  </view>
+</view>
+
+
+
+<view class="hb">
+  <view class="hb1">
+    <text class="hb1-1">环保冷知识</text>
+    <text class="hb1-2">
+      <text class="hb1-3">最热</text>
+      <text class="hb1-4">最新</text>
+    </text>
+  </view>
+  <view class="hb2" bindtap="jingcai1">
+    <text class="hb2-1" style="position: relative; left: 14rpx; top: 8rpx">01</text>
+    <text class="hb2-2">植物也"吹空调"</text>
+    <view class="hb2-3" style="position: relative; left: 61rpx; top: 30rpx">120点赞</view>
+    <view class="hb2-4"></view>
+  </view>
+  <view class="hb2">
+    <text class="hb3-1" style="position: relative; left: 14rpx; top: 0rpx">02</text>
+    <text class="hb2-2" style="position: relative; left: 64rpx; top: -58rpx; width: 1000rpx; display: block">咖啡渣变身清洁剂"吹空调"</text>
+    <view class="hb2-3" style="position: relative; left: 64rpx; top: -34rpx">100点赞</view>
+    <view class="hb2-4" style="position: relative; left: 61rpx; top: -34rpx"></view>
+  </view>
+  <view class="hb2">
+    <text class="hb4-1" style="position: relative; left: 14rpx; top: -11rpx">03</text>
+    <text class="hb2-2" style="position: relative; left: 18rpx; top: -15rpx">快递盒再利用，变身收纳神器</text>
+    <view class="hb2-3" style="position: relative; left: 60rpx; top: 18rpx">56点赞</view>
+    <view class="hb2-4" style="position: relative; left: 60rpx; top: 18rpx"></view>
+  </view>
+  <view class="hb2" style="position: relative; left: 0rpx; top: -8rpx">
+    <text class="hb5-1" style="position: relative; left: 14rpx; top: 8rpx">04</text>
+    <text class="hb2-2">"素颜"出行更环保</text>
+    <view class="hb2-3" style="position: relative; left: 61rpx; top: 31rpx">45点赞</view>
+    <view class="hb2-4"></view>
+  </view>
+  <view class="hb2">
+    <text class="hb6-1" style="position: relative; left: 14rpx; top: 8rpx">05</text>
+    <text class="hb2-2">熄灯一小时，星星更闪耀</text>
+    <view class="hb2-3" style="position: relative; left: 61rpx; top: 33rpx">33点赞</view>
+    <view class="hb2-4"></view>
+  </view>
+  <view class="hb2">
+    <text class="hb7-1" style="position: relative; left: 14rpx; top: 8rpx">06</text>
+    <text class="hb2-2">素食一天，碳少一点</text>
+    <view class="hb2-3" style="position: relative; left: 61rpx; top: 18rpx">59点赞</view>
+    <view class="hb2-4"></view>
+  </view>
+</view>

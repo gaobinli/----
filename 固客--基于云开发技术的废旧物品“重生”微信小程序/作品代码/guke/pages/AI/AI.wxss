@@ -1,0 +1,139 @@
+/* pages/index1/index1.wxss */
+
+.input_box{
+    position: fixed;
+    width: 100%;
+    bottom: 0rpx;
+    display: flex;
+    padding: 16rpx 0rpx;
+    background-color: #f6f6ff;
+    justify-content: space-evenly;
+}
+.meau{
+    background-color: #189685;
+    color: #fff;
+
+    font-size: 10pt;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-right-radius: 15rpx;
+    border-bottom-right-radius: 15rpx;
+    width: 15%;
+}
+input{
+    border: 1rpx solid gray;
+    padding: 10rpx 10px;
+    border-top-left-radius: 15rpx;
+    border-bottom-left-radius: 15rpx;
+    width: 80%;
+    background-color: #fff;
+}
+/* 按钮框 */
+.meau_list{
+    position: fixed;
+    width: 100%;
+    bottom: 110rpx;
+    display: flex;
+    margin: 0rpx 10rpx 0rpx 10rpx;
+}
+.meau_item{
+    background-color: #449262;
+    margin-right: 10rpx;
+    color: #fff;
+    font-size: 9pt;
+    padding: 3rpx 8rpx;
+    border-radius: 10rpx;
+}
+.image{
+    width: 80rpx;
+    height: 80rpx;
+    border-radius: 10rpx;
+}
+.messages{
+    margin: 10rpx 10rpx 0rpx 10rpx;
+    
+}
+.page{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    background-image: url('https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/pic_5tu_big_202009160946149999.jpg');
+}
+.messages .item{
+    margin-bottom: 40rpx;
+    display: flex;
+    flex-direction: column;
+}
+.user{
+
+    display: grid;
+
+    grid-template-columns: repeat(2,auto auto);
+    align-self: flex-end;
+}
+.assistant{
+ 
+    display: grid;
+
+    grid-template-columns: repeat(2,auto auto);
+    align-self: flex-start;
+}
+.content{
+    background-color: rgba(60, 179, 113, 0.6);
+    color: #fff;
+    padding: 10rpx;
+    font-size: 10pt;
+    border-radius: 10rpx;
+    max-width: 530rpx;
+}
+.user .content{
+    margin-right: 10rpx;
+    align-self: flex-start;
+}
+.assistant .content{
+    margin-left: 10rpx;
+    align-self: flex-start;
+}
+.messages .item{
+    margin-bottom: 40rpx;
+    display: flex;
+    flex-direction: column;
+}
+.user{
+
+    display: grid;
+
+    grid-template-columns: repeat(2,auto auto);
+    align-self: flex-end;
+}
+.assistant{
+ 
+    display: grid;
+
+    grid-template-columns: repeat(2,auto auto);
+    align-self: flex-start;
+}
+.content{
+    background-color: rgba(60, 179, 113, 0.6);
+    color: #fff;
+    padding: 10rpx;
+    font-size: 10pt;
+    border-radius: 10rpx;
+    max-width: 530rpx;
+}
+.user .content{
+    margin-right: 10rpx;
+    align-self: flex-start;
+}
+.assistant .content{
+    margin-left: 10rpx;
+    align-self: flex-start;
+}

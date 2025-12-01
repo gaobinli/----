@@ -1,0 +1,53 @@
+<!-- 搜索框 -->
+<view class="jianbianse">
+  <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E6%B8%90%E5%8F%98%E8%89%B2.png" mode=""/>
+  <view class="text">今日空气质量:67 优</view>
+</view>
+
+<!-- 菜单栏 -->
+<view class="Box" style="position: relative; left: 2rpx; top: -177rpx">
+  <view class="a1"></view>
+  <view class="a2">——快速上门回收——</view>
+  <view class="nav-box">
+    <block wx:for="{{navList}}">
+      <view class="nav">
+        <image  bindtap="yijian" src="{{item.src}}" mode="widthFix"></image>
+      </view>
+    </block>
+  </view>
+  <view class="nav1-box">
+    <block wx:for="{{nav1List}}">
+      <view class="nav1">
+        <image  bindtap="yijian" src="{{item.src}}" mode="widthFix"></image>
+      </view>
+    </block>
+  </view>
+  <view class="input" bindtap="yijian">一键回收</view>
+</view>
+
+<!-- 工具栏 -->
+<view class="box">
+  <view class="box1" bindtap="aixin"> 
+    <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%BB%84.png" class="img1" mode=""/>
+    <view class="box1_1">爱心捐物</view>
+    <view class="box1_2">共筑温暖 无私奉献</view>
+    <image class="box1_3" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E5%9B%BE%E7%89%87%E7%B4%A0%E6%9D%90/box.png" mode="widthFix"/>
+  </view>
+  <view class="box2" bindtap="huishou"> 
+    <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E7%B2%89.png" class="img2"  mode=""/>
+    <view class="box2_1">回收指南</view>
+    <view class="box2_2">循环利用 环保生活</view>
+    <image style="position: relative; left: 266rpx; top: -105rpx" class="box2_3" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E5%9B%BE%E7%89%87%E7%B4%A0%E6%9D%90/glasses.png" mode="widthFix"/>
+  </view>
+  <view class="box3"> 
+    <image class="img3" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E8%93%9D.png" mode=""/>
+    <view class="box3_1">短视频</view>
+    <view class="box3_2">娱乐一下~</view>
+    <image class="box3_3" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E5%9B%BE%E7%89%87%E7%B4%A0%E6%9D%90/laptop-1.png" mode="widthFix"/>
+  </view>
+</view>
+<movable-area class="movable-area">
+  <movable-view x="900rpx" y="820rpx" animation="{{false}}" class="movable-view" direction='all' bindtap="AI">
+    <image class="xf_image" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/AI%E6%99%BA%E8%83%BD%E6%9C%8D%E5%8A%A1.png"></image>
+  </movable-view>
+</movable-area>

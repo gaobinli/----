@@ -1,0 +1,10 @@
+<!--pages/huanbao/huanbao.wxml-->
+<view>
+  <view class="h1" wx:for="{{list}}">
+    <view><video src="{{item.src}}"></video></view>
+    <view class="t1">{{item.title}}</view>
+    <text class="h2">{{item.form}}</text>
+    <text class="h3">{{item.time+''}}小时前</text>
+  </view>
+</view>
+

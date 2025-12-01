@@ -1,0 +1,22 @@
+<view class="tip">当前第{{current}}题/共{{total}}题</view>
+<progress class="pro" percent="{{percent}}" border-radius="20" stroke-width="10"/>
+<view class="type">类型：{{subject.type}}</view>
+<view>题目：{{subject.title}}</view>
+<checkbox-group bindchange="checkboxChange">
+    <view wx:for="{{subject.options}}" class="item" class="op">
+        <checkbox value="{{item.code}}" checked="{{isSelect}}"/>
+        <text>{{item.code}}:{{item.option}}</text>
+    </view>
+</checkbox-group>
+
+<button type="primary" bindtap="submit" class="dati">提交答题</button>
+
+<view wx:if="{{totalScore>-1}}" class="totalScore">
+    <view>用户得分：{{totalScore}}</view>
+    <view class="error">
+        您答错了{{totalError}}道题 
+        <text bindtap="seeError" wx:if="{{totalError>0}}">点击查看您的奖品</text>
+    </view>
+</view>
+
+

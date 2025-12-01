@@ -1,0 +1,39 @@
+/* pages/index3/index3.wxss */
+page{
+  background-image: linear-gradient(rgb(153, 230, 153),rgba(197, 215, 223, 0.671));
+}
+.tip{
+  text-align: center;
+  color: red;
+  margin: 15rpx;
+  font-size: 42rpx;
+  margin-top: 70rpx;
+}
+.item{
+  margin: 20rpx;
+}
+.pro{
+  margin: 20rpx;
+}
+.totalScore{
+  text-align: center;
+  margin: 60rpx;
+  color: rgb(17, 235, 17);
+  font-size: 60rpx;
+}
+.error{
+  color: red;
+  font-size: 40rpx;
+  margin-top: 20rpx;
+}
+.op{
+  margin-top: 45rpx;
+  margin-left: 40rpx;
+}
+.dati{
+  margin-top: 160rpx;
+}
+.type{
+  color: red;
+  font-size: 50rpx;
+}

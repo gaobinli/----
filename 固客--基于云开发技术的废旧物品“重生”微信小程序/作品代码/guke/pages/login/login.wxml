@@ -1,0 +1,7 @@
+<!--pages/login/login.wxml-->
+<view class="content">
+  <view class="outlook"><image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E7%99%BB%E9%99%86%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E7%9F%A9%E5%BD%A2.png" mode=""/></view>
+  <view class="name">固客</view>
+  <button size="mini" style="margin-top: 72rpx;" bind:tap="onClickLogin">手机号快捷登录</button>
+  <button size="mini" bind:tap="onClickNotLogin">暂不登录</button>
+</view>

@@ -1,0 +1,168 @@
+/* pages/jingcai/jingcai.wxss */
+page {
+  background-color: rgb(209, 239, 221);
+}
+.jc{
+  margin-top: 20px;
+  margin-left: 3%;
+  background-color: #fff;
+  width: 93%;
+  height: 150px;
+  border-radius: 5px;
+}
+.jc1{
+  background-color:rgb(165, 214, 63);
+  width: 40px;
+  height: 150px;
+  color: white;
+  float: left;
+  align-items: center;
+  display: flex;  
+  justify-content: center;
+  writing-mode: vertical-rl;
+  border-radius: 5px;
+}
+.jc2{
+  width: 130px;
+  height: 150px;
+  float: left;
+  border-right: 4px solid #eee;
+}
+.jc2-1{
+  color: rgb(160, 160, 160);
+  font-size: 45px;
+  text-align: center;
+  margin-top: 15px;
+}
+.jc2-2{
+  text-align: center;
+  font-size: 45px;
+  color: rgb(160, 160, 160);
+}
+.jc3{
+  font-size: 45px;
+  font-weight: bolder;
+  float: right;
+  width: 175px;
+  height: 75px;
+  line-height: 75px;
+  text-align: center;
+  border-bottom: 4px solid #eee;
+}
+.jc4{
+  float: right;
+  width: 175px;
+  height: 75px;
+}
+.jc4-1{
+  font-size: 18px;
+  color: #aaa;
+  text-align: center;
+  margin-top: 10px;
+}
+.jc4-2{
+  font-size: 18px;
+  color: black;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+.hb{
+  margin-left: 3%;
+  margin-top: 15px;
+  background-color: #fff;
+  width: 93%;
+  border-radius: 5px;
+}
+.hb1{
+  margin-left: 3%;
+  width: 93%;
+  margin-bottom: 35px;
+}
+.hb1-1{
+  position: relative;
+  font-size: 18px;
+  top: 15px;
+  left: 5px;
+}
+.hb1-2{
+  position: relative;
+  font-size: 18px;
+  top: 15px;
+  left: 160px;
+  background-color:rgb(242, 242, 255);
+}
+.hb1-3{
+  color: rgb(187, 224, 108);
+  font-size: 12px;
+  background-color: #fff;
+  margin-left: 5px;
+  position: relative;
+  top: -2px;
+}
+.hb1-4{
+  color: rgb(217, 214, 214);
+  font-size: 12px;
+  margin-left: 15px;
+  position: relative;
+  left: -5px;
+  top: -2px;
+}
+.hb2{
+  margin-left: 3%;
+  width: 93%;
+  margin-top: 15px;
+  height: 60px;
+}
+.hb2-1{
+  color: rgb(241, 14, 116);
+  position: relative;
+  font-size: 20px;
+}
+.hb3-1{
+  color: rgb(255, 173, 50);
+  position: relative; 
+  font-size: 20px;
+}
+.hb4-1{
+  color: rgb(115, 166, 121);
+  position: relative;
+  font-size: 20px;
+}
+.hb5-1{
+  color: rgb(218, 229, 222);
+  position: relative;
+  font-size: 20px;
+}
+.hb6-1{
+  color: rgb(218, 229, 222);
+  position: relative;
+  font-size: 20px;
+}
+.hb7-1{
+  color: rgb(218, 229, 222);
+  position: relative;
+  font-size: 20px;
+}
+.hb2-2{
+  position: relative;
+  left: 8px;
+  top: 2px;
+  /* width: 250rpx; */
+}
+.hb2-3{
+  position: relative;
+  left: 30px;
+  font-size: 12px;
+  color: #bbb;
+  top: 5px;
+}
+.hb2-4{
+  width: 280px;
+  height: 2px;
+  background-color: #ddd;
+  position: relative;
+  top: 15px;
+  left: 32px;
+}

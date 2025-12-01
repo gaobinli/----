@@ -1,0 +1,123 @@
+<view class="all_index">
+  <!-- 顶部背景 -->
+  <view class="header_top">
+    <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/footer.png?sign=03bae3205bb91ac4af6a7a6a521e7451&t=1718060227" mode="" class="header_img"/>
+    <!-- <view class="header_small_img">
+      <view class="header_img_one">
+        <image src="../../image/return.png" mode="" />
+      </view>
+      
+    </view> -->
+  </view>
+  <!-- 个人头像等信息 -->
+  <view class="header_son">
+      <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/logo.jpg?sign=d6d0592980f20c15275f9a71bb0dcd4f&t=1718060248" mode=" " class="header_son_img"/>
+      <view class="main_title">
+        <text class="title">固客</text>
+        <text class="fu_title">IP归属: 湖北</text>
+      </view>
+      <view class="qiandao">74积分</view>
+  </view>
+  <!-- 签到赢好礼 -->
+  <view class="win">
+    <view class="title"><view class="qian" style="margin-left: 10rpx; display: inline-block; margin-top: 20rpx;">签</view><view class="dao" style="margin-left: 10rpx; display: inline-block; margin-top: 20rpx;">到</view><view class="dao" style="margin-left: 10rpx; display: inline-block; margin-top: 20rpx;">赢</view><view class="hao" style="margin-left: 10rpx; display: inline-block; margin-top: 20rpx;">好</view><view class="li" style="margin-left: 10rpx; display: inline-block; margin-top: 20rpx;">礼</view></view>
+    <view class="item">
+      <view class="item_day">
+          <text class="item_day_f">第1天</text>
+          <text class="item_day_s">10积分</text>
+      </view>
+      <view class="item_day">
+          <text class="item_day_f">第2天</text>
+          <text class="item_day_s">10积分</text>
+      </view>
+      <view class="item_day">
+          <text class="item_day_f">第3天</text>
+          <text class="item_day_s">10积分</text>
+      </view>
+      <view class="item_day">
+          <text class="item_day_f">第4天</text>
+          <text class="item_day_s">10积分</text>
+      </view>
+      <view class="item_day">
+          <text class="item_day_f">第5天</text>
+          <text class="item_day_s">10积分</text>
+      </view>
+      <view class="item_day">
+          <text class="item_day_f">第6天</text>
+          <text class="item_day_s">10积分</text>
+      </view>
+      <view class="item_day">
+          <text class="item_day_f">第7天</text>
+          <text class="item_day_s">10积分</text>
+      </view>
+
+    </view>
+    <view class="daka">
+      <button>签到</button>
+    </view>
+  </view>
+
+
+  <!-- 我的订单及其他 -->
+  <view class="content">
+    <navigator class="mymenu" url="../mymenu/mymenu">
+      <text>我的订单</text>
+      <!-- <navigator class="all">全部 >
+      </navigator> -->
+    </navigator>
+    <view class="mymenuclass">
+      <navigator>
+        <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E5%BE%85%E5%8F%91%E8%B4%A7.png" mode=""/>
+        <text>待发货</text>
+      </navigator>
+      <navigator>
+        <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E5%BE%85%E6%94%B6%E8%B4%A7.png" mode=""/>
+        <text>待收货</text>
+      </navigator>
+      <navigator>
+        <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E5%9C%B0%E5%9D%80.png" mode=""/>
+        <text>收货地址</text>
+      </navigator>
+      <navigator>
+        <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E5%BE%85%E5%8F%96%E4%BB%B6.png" mode=""/>
+        <text>待取件</text>
+      </navigator>
+      <navigator>
+        <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E5%94%AE%E5%90%8E.png" mode=""/>
+        <text>售后</text>
+      </navigator>
+    </view>
+
+    <view class="content_other">
+      <navigator class="other">
+        <text>其它</text>
+        <!-- <navigator class="all">全部 >
+        </navigator> -->
+      </navigator>
+      <view class="mymenuclass">
+        <navigator>
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E6%B5%8F%E8%A7%88%E8%AE%B0%E5%BD%95.png" mode=""/>
+          <text>浏览记录</text>
+        </navigator>
+        <navigator>
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E6%88%91%E7%9A%84%E6%94%B6%E8%97%8F.png" mode=""/>
+          <text>我的收藏</text>
+        </navigator>
+        <navigator>
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E6%88%91%E7%9A%84%E7%82%B9%E8%B5%9E.png" mode=""/>
+          <text>我的点赞</text>
+        </navigator>
+        <navigator>
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E5%9C%B0%E5%9D%80.png" mode=""/>
+          <text>地址</text>
+        </navigator>
+        <navigator url="../reduce/reduce">
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/%E8%AE%BE%E7%BD%AE.png" mode=""/>
+          <text>设置</text>
+        </navigator>
+      </view>
+
+    </view>  
+
+  </view>
+</view>

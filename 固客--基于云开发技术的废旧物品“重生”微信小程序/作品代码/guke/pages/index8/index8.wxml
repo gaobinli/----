@@ -1,0 +1,78 @@
+<!--pages/index7/index7.wxml-->
+<view class="ai1">
+  <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E4%B8%8B%E5%8D%95%E5%9B%9E%E6%94%B6.png" mode=""/>
+</view>
+
+
+
+<view class="ai2">
+  <view>
+    <text class="ai2_1">回收品类</text>
+    <text class="ai2_2">暂不支持回收品类</text>
+    <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E6%8F%90%E7%A4%BA.png" mode=""/>
+  </view>
+  <view class="ai2_3">
+    <block wx:for="{{navList}}">
+      <view class="ai2_4">
+        <image src="{{item.src}}" mode="widthFix"></image>
+      </view>
+    </block>
+  </view>
+  <view class="ai2_3s">
+    <block wx:for="{{navList1}}">
+      <view class="ai2_4s">
+        <image  src="{{item.src}}" mode="widthFix"></image>
+      </view>
+    </block>
+  </view>
+</view>
+
+
+
+
+<view class="ai3">
+  <View class="ai3_0"></View>
+  <view>
+    <text class="ai3_1">快递上门取件</text>
+    <view class="ai3_2">顺丰|京东|德邦</view>
+  </view>
+  <view class="ai3_3"></view>
+  <view>
+    <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E5%AE%9A%E4%BD%8D.png" mode=""/>
+    <text class="ai3_4">取件地址</text>
+    <view class="ai3_5">请输入上门取件地址</view>
+    <view class="ai3_6"><image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E7%AE%AD%E5%A4%B4.png" mode=""/></view>
+  </view>
+  <view class="ai3_7"></view>
+  <view>
+    <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E6%97%B6%E9%97%B4.png" mode=""/>
+    <text class="ai3_4">取件时间</text>
+    <view class="ai3_5">请输入上门取件时间</view>
+    <view class="ai3_6"><image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E7%AE%AD%E5%A4%B4.png" mode=""/></view>
+  </view>
+  <view class="ai3_7"></view>
+</view>
+
+
+
+<view class="ai4">
+  <view class="ai4_1"><image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E9%87%8D%E9%87%8F.png" mode=""/></view>
+  <view class="ai4_2">预估重量</view>
+  <view class="ai4_3">
+    <text>5 - 1 0Kg</text>
+    <text>(约20件)</text>
+  </view>
+  <view class="ai4_4">
+    <text>1 0 - 2 0Kg</text>
+    <text>(约40件)</text>
+    <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E5%8B%BE.png" mode=""/>
+  </view>
+  <view class="ai4_5">
+    <text>3 0 K g</text>
+    <text>(约60件)</text>
+  </view>
+</view>
+<view class="ai5">
+  <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%BB%E7%95%8C%E9%9D%A2%E7%B4%A0%E6%9D%90/%E6%8C%89%E9%92%AE.png" mode=""/>
+  <text>预约上门</text>
+</view>

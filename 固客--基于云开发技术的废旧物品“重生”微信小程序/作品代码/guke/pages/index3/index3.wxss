@@ -1,0 +1,158 @@
+.dingbu{
+  font-weight: bold;
+  font-size: 25px;
+  height: 120px;
+  text-align: center;
+  line-height: 120px;
+  background-color: rgb(251, 251, 251);
+}
+.container{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background-color:#FFF;
+}
+.nav_left{
+  width:30%;
+  height:100%;
+  background:#F2F2F2;
+  text-align:center;
+  position:absolute;
+  top:0;
+  left:0;
+}
+.nav_left .nav_left_items{
+  height:100rpx;
+  line-height:100rpx;
+  font-size:28rpx;
+}
+.nav_left .nav_left_items.active{
+  position:relative;
+  background:#FFF;
+  color:darkturquoise;
+}
+.nav_left .nav_left_items.active::before{
+  display: inline-block;
+  width:6rpx;
+  height:60rpx;
+  background:darkturquoise;
+  content:'';
+  position:absolute;
+  top:20rpx;
+  left:0;
+}
+.nav_right{
+  position:absolute;
+  top:0;
+  right:0;
+  width:75%;
+  height:100%;
+}
+ 
+.nav_right .nav_right_items{
+  width: 33.33%; 
+  text-align: center;  
+  padding:40rpx 40rpx;
+} 
+.nav_right .nav_right_items .img{
+  margin-left: 15px;
+  width: 200rpx;  
+  height: 300rpx; 
+} 
+.nav_right .nav_right_items .name{
+  width: 130px;
+  position: relative;
+  left: 120px;
+  top: -166px;
+  display: block;  
+  margin-top: 20rpx;  
+  font-size: 24rpx;  
+  overflow: hidden;  
+  text-overflow: ellipsis;  
+} 
+.nav_right .nav_right_items .shuliang{
+  border: 1px solid rgb(161, 161, 161);
+  border-radius: 4px;
+  position: relative;
+  left: 220px;
+  top: -150px;
+}
+.nav_right .nav_right_items .jiage{
+  position: relative;
+  left: 95px;
+  top: -80px;
+  font-weight: bold;
+  color: red;
+}
+.nav_right .nav_right_items .img1{
+  position: relative;
+  width: 20px;  
+  height: 20px;
+  left: 195px;
+  top: -100px;
+}
+.nocate{
+  padding:100rpx;
+  text-align: center;  
+} 
+ 
+.nocate image{
+  width:70rpx;
+  height:70rpx;
+}
+.nocate text{
+  font-size:28rpx;
+  display:block;
+  color:#BBB;
+}
+/*隐藏滚动条*/
+::-webkit-scrollbar{
+  width: 0;
+  height: 0;
+  color: transparent;
+}
+/* 拖动盒子 */
+.movable-area{
+  pointer-events:none;
+  /* 这个属性设置为none,让所有事件穿透过去 */
+  z-index: 100;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  }
+.movable-view{
+  pointer-events:auto;
+  /* 重设为auto,覆盖父属性设置 */
+  height: 100rpx;
+  width: 120rpx;
+  /* bottom: 0rpx; */
+  /* background: red; */
+  }
+  .xf-text {
+    font-size:10px;
+    color:#255DEA;
+    margin-top: 10rpx;
+}
+.xf_button{
+    background-color: rgba(255, 255, 255, 0);
+    border: 0px;
+    height: 100rpx;
+    top: 70%;
+    right: 0;
+    bottom: 20rpx;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+  }
+.xf_button::after{
+  border: 0px;
+}
+.xf_image{
+  z-index: 5;
+  width: 90rpx;
+  height: 95rpx;
+}

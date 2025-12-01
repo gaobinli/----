@@ -1,0 +1,34 @@
+<view class="dingbu">固客小店</view>
+<view class="container">
+  <scroll-view class='nav_left' scroll-y='true'>
+    <block wx:for="{{cateItems}}" wx:key="{{index}}">
+      <view class="nav_left_items {{curNav==item.cate_id?'active':''}}" bindtap="switchRightTab" data-index='{{index}}' data-id="{{item.cate_id}}">{{item.cate_name}}</view>
+    </block>
+  </scroll-view>
+  <scroll-view class="nav_right" scroll-y="true">
+    <!--如果有数据，才遍历项-->
+    <view wx:if="{{cateItems[curIndex].children.length>0}}">
+      <block wx:for="{{cateItems[curIndex].children}}" wx:key="{{index}}">
+        <view class="nav_right_items" style="width: 242rpx; height: 370rpx; display: block; box-sizing: border-box">
+        <!--界面跳转 -->
+          <navigator url="../../detail/detail">
+            <image class="img" src="{{item.image}}"></image>
+            <text class="name">{{item.name}}</text>
+            <text class="shuliang">{{item.shuliang}}</text>
+            <text class="jiage">{{item.jiage}}</text>
+            <image class="img1" src="{{item.image1}}"></image>
+          </navigator>
+        </view>
+      </block>
+    </view>
+    <!--如果无数据，则显示数据-->
+    <view class="nocate" wx:else>
+      <text>该分类暂无数据</text>
+    </view>
+  </scroll-view>
+</view>
+<movable-area class="movable-area">
+  <movable-view x="900rpx" y="820rpx" animation="{{false}}" class="movable-view" direction='all' bindtap="AI">
+    <image class="xf_image" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/AI%E6%99%BA%E8%83%BD%E6%9C%8D%E5%8A%A1.png"></image>
+  </movable-view>
+</movable-area>

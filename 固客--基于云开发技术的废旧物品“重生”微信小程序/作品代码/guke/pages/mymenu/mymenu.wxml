@@ -1,0 +1,90 @@
+<view class="page">
+	<view class="page__bd">
+		<view class="weui-tab">
+			<view class="weui-navbar">
+				<block wx:for="{{tabs}}" wx:key="*this">
+					<view id="{{index}}" class="weui-navbar-item {{activeIndex == index ? 'weui-navbar-item-on' : ''}}" bindtap="tabClick">
+						<view class="weui-navbar__title">{{item}}</view>
+					</view>
+				</block>
+			</view>
+			<view class="weui-tab__panel">
+				<!-- 第1个页面 -->
+				<view class="weui-tab_content" hidden="{{activeIndex != 0}}">
+          <view class="content">
+            <view class="shop1">
+              <view class="shop1_top">
+                <view class="shop1_top_title">
+                  <text class="title">清洁大王</text>
+                  <text class="fu_title">等待买家发货</text>
+                </view>
+                <view class="shop1_top_pic">
+                  <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/41.png.png" mode=""/>
+                </view>
+                <view class="shop1_top_txt">
+                  <view class="shop1_top_txt_small">非离子衣物乳化剂 去渍神器 白色衣服强力去污渍 油渍发黄 渗透清洁剂</view>
+                  <view class="shop1_top_txt_big">强力去污</view>
+                </view>
+                <view class="shop1_top_price">
+                    <text>￥19.99</text>
+                    <text>x1</text>
+                </view>
+              </view>
+              <view class="shop1_center">
+                <view style="margin-left:220rpx ;">运费险</view><view  style="margin-left:40rpx ;"> 确认收货前退货可理赔 </view><view style="margin-left:40rpx ;">￥0.00 x1</view>
+              </view>
+              <view class="shop1_btm">
+                <view class="return">申请退款</view>
+                <view class="ing">查看物流</view>
+                <view class="get">确认收货</view>
+              </view>
+            </view>
+
+            <view class="shop1" style="margin-top: 20rpx;">
+              <view class="shop1_top">
+                <view class="shop1_top_title">
+                  <text class="title">清洁大王</text>
+                  <text class="fu_title">等待买家发货</text>
+                </view>
+                <view class="shop1_top_pic">
+                  <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E7%B4%A0%E6%9D%90/41.png.png" mode=""/>
+                </view>
+                <view class="shop1_top_txt">
+                  <view class="shop1_top_txt_small">非离子衣物乳化剂 去渍神器 白色衣服强力去污渍 油渍发黄 渗透清洁剂</view>
+                  <view class="shop1_top_txt_big">强力去污</view>
+                </view>
+                <view class="shop1_top_price">
+                    <text>￥19.99</text>
+                    <text>x1</text>
+                </view>
+              </view>
+              <view class="shop1_center">
+                <view style="margin-left:220rpx ;">运费险</view><view  style="margin-left:40rpx ;"> 确认收货前退货可理赔 </view><view style="margin-left:40rpx ;">￥0.00 x1</view>
+              </view>
+              <view class="shop1_btm">
+                <view class="return">申请退款</view>
+                <view class="ing">查看物流</view>
+                <view class="get">确认收货</view>
+              </view>
+            </view>
+          </view>
+
+				</view>
+				<!-- 第2个页面 -->
+				<view class="weui-tab_content" hidden="{{activeIndex != 1}}">
+					2
+				</view>
+				<!-- 第3个页面 -->
+				<view class="weui-tab_content" hidden="{{activeIndex != 2}}">
+					3
+				</view>
+				<!-- 第4个页面 -->
+				<view class="weui-tab_content" hidden="{{activeIndex != 3}}">
+					4
+				</view>
+				
+			</view>
+
+		</view>
+  </view>
+</view>

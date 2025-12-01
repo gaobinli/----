@@ -1,0 +1,134 @@
+<view class="swiper-tab">
+    <view class="swiper-tab-item {{currentTab==0?'active':''}}" data-current="0" bindtap="clickTab">固客圈</view>
+    <view class="swiper-tab-item {{currentTab==1?'active':''}}" data-current="1" bindtap="clickTab">信息</view>
+</view>
+ 
+<swiper current="{{currentTab}}" duration="300"  bindchange="swiperTab" style='height:8000rpx;'>
+  <swiper-item>
+      <mp-navigation-bar back="{{false}}" title="朋友圈">
+  <image style="position: relative; left: -282rpx; top: 2rpx" slot="left" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E6%9C%8B%E5%8F%8B%E5%9C%88/237%E6%8B%8D%E7%85%A7.png" mode="" class="go-publish" bindtap="gopublish"/>
+  <image style="position: relative; left: -292rpx; top: 0rpx" slot="left" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E6%9C%8B%E5%8F%8B%E5%9C%88/%E5%8A%A0%E8%BD%BD.png" class="refresh" animation="{{animation}}" bindtap="refresh"/>
+</mp-navigation-bar>
+<view class="item" wx:for="{{list}}" wx:index="index">
+  <view class="left">
+    <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E6%9C%8B%E5%8F%8B%E5%9C%88/577b1c560ddc31f2294cfba8a8d739e.jpg" mode="" class="avatar"/>
+  </view>
+  <view class="right">
+    <view class="nickname" style="width: 200rpx; display: block; box-sizing: border-box">{{userInfo.nickName}}</view>
+    <view class="content">{{item.content}}</view>
+    <view class="image-list">
+      <image src="{{image}}" wx:for-items="{{item.images}}" wx:for-item="image"  class="image"/>
+    </view>
+    <view class="time-area">
+    <view class="time">{{item.time}}</view>
+    <view>
+      <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E6%9C%8B%E5%8F%8B%E5%9C%88/%E4%B8%A4%E4%B8%AA%E7%82%B9.png" mode="" class="operation-button" catchtap="showOperationPannel" data-index="{{index}}"/>
+      <view class="operation-pannel" wx:if="{{showOperationPannelIndex==index}}">
+        <view class="tab" catchtap="clicklove" data-index="{{index}}">
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E6%9C%8B%E5%8F%8B%E5%9C%88/%E8%B5%9E.png" mode="" class="image"/>
+          <text> 赞</text>
+        </view>
+        <view class="tab" data-index="{{index}}" catchtap="clickComment">
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E6%9C%8B%E5%8F%8B%E5%9C%88/%E8%AF%84%E8%AE%BA.png" mode="" class="image"/>
+          <text> 评论</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="love-comment">
+    <view class="love" wx:if="{{item.loveList.length>0}}">
+      <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E6%9C%8B%E5%8F%8B%E5%9C%88/%E8%B5%9E.png" mode="" class="love-icon"/>
+      <text class="love-nickname" wx:for-items="{{item.loveList}}" wx:for-item="love">{{love.nickName}}</text>
+    </view>
+    <view class="comment" wx:if="{{item.commentList.length>0}}">
+      <view wx:for-items="{{item.commentList}}" wx:for-item="comment">
+        <text class="comment-nickname">{{comment.nickName}}</text>
+        <text class="comment-conetnt">{{comment.content}}</text>
+      </view>
+
+    </view>
+  </view>
+</view>
+</view>
+<view wx:if="{{refresh&&loading&&list.length==0}}" class="weui-loadmore">
+        <view class="weui-loading weui-loading-animation"></view>
+        <!-- <image src="/_assets/loading-icon.1d274d77.svg" class="weui-loading-animation"/> -->
+        <view class="weui-loadmore__tips">正在刷新列表</view>
+</view>
+<view wx:if="{{haveMoreData&&loadMore}}" class="weui-loadmore">
+        <view class="weui-loading weui-loading-animation"></view>
+        <!-- <image src="/_assets/loading-icon.1d274d77.svg" class="weui-loading-animation"/> -->
+        <view class="weui-loadmore__tips">加载更多</view>
+</view>
+<view wx:if="{{!haveMoreData}}" class="weui-loadmore">
+        <!-- <view class="weui-loading weui-loading-animation"></view> -->
+        <!-- <image src="/_assets/loading-icon.1d274d77.svg" class="weui-loading-animation"/> -->
+        <view class="weui-loadmore__tips">没有更多数据</view>
+</view>
+<view class="comment-add" style="bottom: {{heightBottom!=''?heightBottom:0}}rpx;" wx:if="{{showCommentAdd}}">
+    <input type="text" class="comment-input" placeholder="评论" focus="{{showCommentAdd}}" bindinput="bindInput" bindfocus="bindFocus"/>
+  <button class="comment-send" type="primary" disabled="{{commentContent.length>0?false:true}}" size="mini" catchtap="clickSend">发 送</button>
+</view>
+    </swiper-item>
+    <swiper-item >
+      <view class="main_res">
+        <view class="response">
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E7%A4%BE%E4%BA%A4%E7%B4%A0%E6%9D%90/%E5%85%B3%E6%B3%A8.png" mode=""/>
+        </view>
+        <view class="txt">
+          <view class="txt_mes">
+            <text class="txt_old">关注通知</text>
+            <text class="txt_young">风过晚舟关注了你</text>
+            <text class="txt_time">10小时前</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="main_res">
+        <view class="response1">
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E7%A4%BE%E4%BA%A4%E7%B4%A0%E6%9D%90/%E8%AF%84%E8%AE%BA%20(2).png" mode=""/>
+        </view>
+        <view class="txt">
+          <view class="txt_mes">
+            <text class="txt_old">消息提醒</text>
+            <text class="txt_young">风过晚舟 赞了你的评论</text>
+            <text class="txt_time">刚刚</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="main_res">
+        <view class="response2">
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E7%A4%BE%E4%BA%A4%E7%B4%A0%E6%9D%90/%E7%B3%BB%E7%BB%9F.png" mode=""/>
+        </view>
+        <view class="txt">
+          <view class="txt_mes">
+            <text class="txt_old">系统通知</text>
+            <text class="txt_young">请重新启动小程序以升级~</text>
+            <text class="txt_time">刚刚</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="main_res">
+        <view class="response3">
+          <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E7%A4%BE%E4%BA%A4%E7%B4%A0%E6%9D%90/%E8%AE%A2%E5%8D%95.png" mode=""/>
+        </view>
+        <view class="txt">
+          <view class="txt_mes">
+            <text class="txt_old">订单通知</text>
+            <text class="txt_young">已成功购买了去污剂，正在安排发货</text>
+            <text class="txt_time">10小时前</text>
+          </view>
+        </view>
+      </view>
+
+    </swiper-item>
+    
+
+</swiper>
+<movable-area class="movable-area">
+  <movable-view x="900rpx" y="820rpx" animation="{{false}}" class="movable-view" direction='all' bindtap="AI">
+    <image class="xf_image" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/AI%E6%99%BA%E8%83%BD%E6%9C%8D%E5%8A%A1.png"></image>
+  </movable-view>
+</movable-area>

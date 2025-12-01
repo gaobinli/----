@@ -1,0 +1,32 @@
+/* pages/index6/index6.wxss */
+.t{
+  margin-left: 3%;
+  width: 93%;
+  margin-top: 50px;
+}
+.t0{
+  margin-left: 3%;
+  width: 93%;
+}
+.t1{
+  font-weight: bold;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+.t2{
+  letter-spacing: 1px;
+  font-size: 12px;
+  font-weight: 550;
+}
+.t3{
+  border-bottom: 1px solid #ccc;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  margin-left: 3%;
+  width: 93%;
+}
+.t4{
+  color: rgb(176, 176, 176);
+  text-align: center;
+  font-size: 12px;
+}

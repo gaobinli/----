@@ -1,0 +1,64 @@
+{
+  "pages": [
+    "pages/index1/index1",
+    "pages/start/start",
+    "pages/jingcai/jingcai",
+    "pages/undownload/undownload",
+    "pages/index5/index5",
+    "pages/index2/index2",
+    "pages/jingcaidetail/jingcaidetail",
+    "pages/index3/index3",
+    "pages/index4/index4",
+    "pages/index6/index6",
+    "pages/index7/index7",
+    "pages/index8/index8",
+    "pages/mymenu/mymenu",
+    "pages/reduce/reduce",
+    "pages/login/login",
+    "pages/jingcai1/jingcai1",
+    "pages/huanbao/huanbao",
+    "pages/AI/AI",
+    "pages/publish/publish"
+  ],
+  "sitemapLocation": "sitemap.json",
+  "window": {
+    "enablePullDownRefresh": true
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#000000",
+    "borderStyle": "white",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/index2/index2",
+        "iconPath": "/image/底部导航栏图标/未选中/首页.png",
+        "selectedIconPath": "/image/底部导航栏图标/选中/首页.png"
+      },
+      {
+        "text": "商城",
+        "pagePath": "pages/index3/index3",
+        "iconPath": "/image/底部导航栏图标/未选中/商城.png",
+        "selectedIconPath": "/image/底部导航栏图标/选中/商城.png"
+      },
+      {
+        "text": "",
+        "pagePath": "pages/index1/index1",
+        "iconPath": "/image/图片素材/logo.jpg",
+        "selectedIconPath": "/image/图片素材/logo.jpg"
+      },
+      {
+        "text": "社交",
+        "pagePath": "pages/index4/index4",
+        "iconPath": "/image/底部导航栏图标/未选中/社交.png",
+        "selectedIconPath": "/image/底部导航栏图标/选中/社交.png"
+      },
+      {
+        "text": "个人",
+        "pagePath": "pages/undownload/undownload",
+        "iconPath": "/image/底部导航栏图标/未选中/个人中心.png",
+        "selectedIconPath": "/image/底部导航栏图标/选中/个人中心.png"
+      }
+    ]
+  }
+}

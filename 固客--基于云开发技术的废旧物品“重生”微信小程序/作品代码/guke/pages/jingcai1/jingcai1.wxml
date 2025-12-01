@@ -1,0 +1,13 @@
+<!--pages/jingcai1/jingcai1.wxml-->
+<view class="a1">
+  <text class="a1-1">May</text>
+  <text class="a1-2">4日</text>
+  <text class="a1-3">5日</text>
+</view>
+<view class="a2">
+  <view class="a2-1">环保冷知识</view>
+  <view class="a2-2">植物也“吹空调”</view>
+  <view class="a2-3">植物在高温下采取了一种类似于吹空调的策略。它们通过蒸购作用，将水分从根部吸收并释放到气孔，然后水蒸汽被空气带走。这过程释放热量，类似于人类通过出汗来降温。植物还能通过调节气儿大小来控制水分流失，就像我们控制空调温度样，以维持适宜的生长环境。</view>
+</view>
+<view class="a3">上一条</view>
+<view class="a4">下一条</view>

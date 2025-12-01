@@ -1,0 +1,158 @@
+/* 顶部 table bar 开始 */
+.page,
+.page__bd {
+  height: 100%;
+}
+.page__bd {
+  padding-bottom: 0;
+}
+.weui-tab_content {
+  padding-top: 60px;
+  text-align: center;
+  font-size: 32rpx;
+}
+.weui-navbar {
+  display: flex;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 500;
+  width: 100%;
+  height: 118rpx;
+  flex-direction: row;
+  text-align: center;
+  color: #3f3f3f;
+  font-size: 32rpx;
+  box-sizing: border-box;
+  background-color: #FFF;
+  border-bottom: 1rpx solid #f5f5f5;
+  /* border:1px solid red; */
+}
+.weui-navbar-item {
+  flex: 1;
+  padding: 34rpx 0px;
+  /* border:1px solid red; */
+  font-size: 32rpx;
+}
+.weui-navbar-item-on {
+  transition: all 0.3s;
+  border-bottom: 8rpx solid #2cad48;
+  color: #000;
+  font-size: 40rpx;
+  font-weight: bold;
+  padding:30rpx 0rpx;
+}
+/* 顶部 table bar 结束 */
+
+/* content 开始 */
+.content{
+  background-color: #f5f5f5;
+  width: 100%;
+  height: 10000rpx;
+  color: #3f3f3f;
+}
+.content .shop1{
+  width: 100%;
+  height: 400rpx;
+  background-color: #fff;
+}
+.content .shop1 .shop1_top{
+  width: 100%;
+  height: 228rpx;
+  border-bottom: 1px solid #f5f5f5;
+}
+.content .shop1 .shop1_top .shop1_top_title{
+  height: 40rpx;
+  width: 100%;
+  /* border: 1px solid red; */
+}
+.content .shop1 .shop1_top .title{
+  width: 50rpx;
+  height: 30rpx;
+  /* border: 1px solid red; */
+  margin-right:380rpx;
+  font-size: 28rpx;
+}
+.content .shop1 .shop1_top .fu_title{
+  width: 80rpx;
+  height: 30rpx;
+  /* border: 1px solid red; */
+  font-size: 30rpx;
+  color:#2cad48;
+}
+
+.content .shop1 .shop1_top .shop1_top_pic{
+  width: 140rpx;
+  height: 140rpx;
+  /* border: 1px solid red; */
+  border-radius: 16%;
+  margin-top:20rpx;
+  margin-left:20rpx;
+  float: left;
+}
+.content .shop1 .shop1_top .shop1_top_pic image{
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 16%;
+}
+.content .shop1 .shop1_top .shop1_top_txt{
+  width: 380rpx;
+  height: 100rpx;
+  /* border: 1px solid red; */
+  font-size: 26rpx;
+  float: left;
+  margin-top:50rpx;
+  margin-left:20rpx;
+}
+.content .shop1 .shop1_top .shop1_top_txt .shop1_top_txt_small{
+  font-size: 22rpx;
+  text-align: left;
+}
+.content .shop1 .shop1_top .shop1_top_txt .shop1_top_txt_big{
+  font-size: 26rpx;
+  text-align: left;
+  margin-top: 12rpx;
+}
+.content .shop1 .shop1_top .shop1_top_price{
+  width: 80rpx;
+  height: 56rpx;
+  /* border: 1px solid red; */
+  float: left;
+  font-size: 24rpx;
+  margin-left:60rpx;
+  margin-top:50rpx;
+}
+.content .shop1 .shop1_top .shop1_top_price text{
+  display: block;
+  text-align: right;
+}
+.content .shop1 .shop1_center{
+  width: 100%;
+  height: 60rpx;
+  border-bottom: 1px solid #f5f5f5;
+  font-size: 24rpx;
+}
+.content .shop1 .shop1_center view{
+  float: left;
+  margin-top:16rpx;
+}
+.content .shop1 .shop1_btm{
+  width: 100%;
+  height: 100rpx;
+  /* border: 1px solid red; */
+  font-size: 30rpx;
+  display: flex;
+  justify-content: flex-end;
+}
+.content .shop1 .shop1_btm view{
+  width: 140rpx;
+  height: 50rpx;
+  border: 1px solid #2cad48;
+  color: #2cad48;
+  margin-top:20rpx;
+  margin-right:40rpx;
+  padding:10rpx 10rpx 0rpx 10rpx;
+  border-radius: 8em;
+}
+
+/* content 结束 */

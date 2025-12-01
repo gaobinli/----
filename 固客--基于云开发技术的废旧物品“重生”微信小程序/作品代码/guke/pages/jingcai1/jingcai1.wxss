@@ -1,0 +1,75 @@
+/* pages/jingcai1/jingcai1.wxss */
+page {
+  background-color: rgb(209, 239, 221);
+}
+.a1{
+  margin-left: 3%;
+  background-color: #fff;
+  width: 93%;
+  height: 23px;
+  border-radius: 5px;
+  margin-top: 80px;
+}
+.a1-1{
+  position: relative;
+  left: 15px;
+  font-size: 14px;
+}
+.a1-2{
+  position: relative;
+  left: 130px;
+  font-size: 14px;
+}
+.a1-3{
+  position: relative;
+  left: 250px;
+  color: #ccc;
+  font-size: 14px;
+}
+.a2{
+  margin-left: 3%;
+  margin-top: 15px;
+  background-color: #fff;
+  width: 93%;
+  height: 260px;
+  border-radius: 15px;
+}
+.a2-1{
+  height: 25px;
+  text-align: center;
+  background-color: rgb(165, 214, 63);
+  font-size: 14px;
+  line-height: 25px;
+  color: white;
+}
+.a2-2{
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}
+.a2-3{
+  margin-left: 8%;
+  margin-top: 3px;
+  width: 84%;
+  color: #aaa;
+}
+.a3{
+  width: 120px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: #fff;
+  margin-top: 15px;
+  margin-left: 10px;
+  text-align: center;
+  line-height: 40px;
+}
+.a4{
+  width: 120px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: #fff;
+  margin-top: -40px;
+  margin-left: 240px;
+  text-align: center;
+  line-height: 40px;
+}

@@ -1,0 +1,12 @@
+<!--pages/index6/index6.wxml-->
+<view class="t"><text class="t1">回收价格波动：</text><text class="t2">回收价格可能会随市场供需情况而波动，因此同一本书在不同时间可能会有不同的回收价格。</text></view>
+<view class="t3"></view>
+<view class="t0"><text class="t1">书籍损坏程度：</text><text class="t2">回收书籍时，书籍的损坏程度会影响回收价格。建议拍摄或描述书籍的状况以便获得准确的估价。</text></view>
+<view class="t3"></view>
+<view class="t0"><text class="t1">回收地区范围：</text><text class="t2">关于回收服务覆盖的地区范围，以及是否有地区限制或者是否提供全国性的回收服务。</text></view>
+<view class="t3"></view>
+<view class="t0"><text class="t1">联系方式：</text><text class="t2">提供客服联系方式，包括电话、电子邮件或在线聊天，以便客户提出问题或解决问题。</text></view>
+<view class="t3"></view>
+<view class="t0"><text class="t1">提供的服务：</text><text class="t2">提供的服务范围，比如提供上门取书服务或者书籍清理和包装服务等。</text></view>
+<view class="t3"></view>
+<view class="t4">已经是最底啦~</view>

@@ -1,0 +1,82 @@
+<!-- index.wxml -->  
+<view class="jianbianse" style="width: 750rpx; height: 352rpx; display: block; box-sizing: border-box">
+  <view class="line">
+    <image class="hot" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/%E6%90%9C%E7%B4%A2.png" mode="widthFix" ></image>
+    <view class="bt1">搜索</view>
+  </view>
+
+  <swiper indicator-dots autoplay indicator-color="rgb(89,89,101)" indicator-active-color="rgb(25,215,133)" interval="3000">
+    <swiper-item wx:for="{{circularlist1}}"><image style="width: 685rpx; height: 300rpx; display: inline-block; box-sizing: border-box" src="{{item.src}}" mode=""/></swiper-item>
+  </swiper>
+
+  <view class="lines">
+      <image class="hots" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/%E5%96%87%E5%8F%AD.png" mode="widthFix"></image>
+      <view class="paomadeng">
+        <swiper  vertical="true" autoplay="true" circular="true" interval="2000" style="height: 55rpx;">
+          <block wx:for="{{msglist}}">
+            <navigator url="" open-type="navigate">
+              <swiper-item>
+                <view class="swiper_item">{{item.tonggao}}</view>
+              </swiper-item>
+            </navigator>
+          </block>
+        </swiper>
+ 
+      </view>
+  </view>
+</view>
+
+
+<view class="ber">
+  <view class="ber1">热门活动</view>
+  <view class="ber2">
+    <view class="ber2_1" bindtap="jingcai">
+      <image style="position: relative; left: -13rpx; top: -14rpx" class="b1" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/%E7%94%BB%E6%9D%BF%201.png" alt=""/>
+      <view class="b2" style="position: relative; left: 58rpx; top: -160rpx">有奖竞猜</view>
+      <view class="b3" style="position: relative; left: 58rpx; top: -150rpx">猜对赢大奖，乐趣无限</view>
+      <image class="b4" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/jiantou.png" alt=""/>
+    </view>
+    <view class="ber2_2"  bindtap="puji">
+      <image style="position: relative; left: -8rpx; top: -50rpx" class="b1" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/%E7%94%BB%E6%9D%BF%202.png" alt=""/>
+      <view class="b2" style="position: relative; left: 58rpx; top: -196rpx">知识普及</view>
+      <view class="b3" style="position: relative; left: 58rpx; top: -186rpx">关于环保那些事儿</view>
+      <image class="b4" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/jiantou.png" alt=""/>
+    </view>
+    <view class="ber2_3" bindtap="huanbao">
+      <image style="position: relative; left: -13rpx; top: -85rpx" class="b1" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/%E7%94%BB%E6%9D%BF%203.png" alt=""/>
+      <view class="b2" style="position: relative; left: 60rpx; top: -230rpx">环保讲座</view>
+      <view class="b3" style="position: relative; left: 58rpx; top: -222rpx">我们只有一个地球</view>
+      <image class="b4" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/jiantou.png" alt=""/>
+    </view>
+    <view class="ber2_4">
+      <image style="position: relative; left: -8rpx; top: -111rpx" class="b1" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/%E7%94%BB%E6%9D%BF%204.png" alt=""/>
+      <view class="b2" style="position: relative; left: 58rpx; top: -258rpx">社区合作</view>
+      <view class="b3" style="position: relative; left: 58rpx; top: -248rpx">携手共进，共创未来</view>
+      <image class="b4" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/jiantou.png" alt=""/>
+    </view>
+  </view>
+</view>
+
+
+<view class="ber3" wx:for="{{list}}">
+  <view>
+    <text class="ber3_1">新闻资讯</text>
+    <text class="ber3_2">查看更多</text>
+  </view>
+  <view class="ber3_3">{{item.title}}</view>
+  <view class="ber3_4">{{item.con}}<text style="color: rgb(42,130,228);">全文</text></view>
+  <view class="ber3_5" style="position: relative; left: -2rpx; top: -21rpx">
+    <image style="position: relative; left: 20rpx; top: 0rpx" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/%E9%A6%96%E9%A1%B5%E7%B4%A0%E6%9D%90/tu.jpg" mode=""/>
+    <view class="t1" style="position: relative; left: 156rpx; top: -115rpx">废旧家电家具回收行业将迎新发展机遇</view>
+    <view class="t2" style="position: relative; left: 156rpx; top: -114rpx">近日，商务部等9部门印发《关于健全废旧家电家具等再生资源回收体系的通知》(以下简称《通知》)。《通知》提出到2025年，在全国范围内建设一批废旧家电家具等再生资源回收体系典型城市......</view>
+    <view class="t3" style="position: relative; left: 194rpx; top: -134rpx">{{item.author}}</view>
+    <view class="t4" style="position: relative; left: 500rpx; top: -165rpx"><text style="color: rgb(67, 207, 124);">{{item.xihuan+''}}</text>喜欢  ·</view>
+    <view class="t5" style="position: relative; left: 592rpx; top: -33rpx"><text style="color: rgb(67, 207, 124);">{{item.pinglun+''}}</text>浏览</view>
+  </view>
+</view>
+<movable-area class="movable-area">
+  <movable-view x="900rpx" y="820rpx" animation="{{false}}" class="movable-view" direction='all' bindtap="AI">
+    <image class="xf_image" src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/AI%E6%99%BA%E8%83%BD%E6%9C%8D%E5%8A%A1.png"></image>
+  </movable-view>
+</movable-area>
+

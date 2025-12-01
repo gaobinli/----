@@ -1,0 +1,32 @@
+<!--pages/reduce/reduce.wxml-->
+<view class="content">
+  <view class="main">
+    <view class="touxiang">
+      <text>头像</text>
+      <image src="https://6761-gaobinli123-4gt0a6w3f5d2f627-1321360048.tcb.qcloud.la/image/logo.jpg?sign=11b8e3c0d84f5890dec7936d71852b8f&t=1718060936" mode=""/>
+    </view>
+    <view class="box">
+      <text>昵称</text>
+      <text class="sec">固 客 ></text>
+    </view>
+    <view class="box">
+      <text>手机号</text>
+      <text class="sec">111******119 ></text>
+    </view>
+    <view class="box">
+      <text>性别</text>
+      <!-- <text class="sec"> -->
+        <radio-group bindchange="" style="font-size: 32rpx;height: 60rpx;width: 220rpx;margin-right: 36rpx;margin-top:8rpx;">
+          <radio value="" />男
+          <radio value=""/>女
+        </radio-group>
+      <!-- </text> -->
+    </view>
+    
+    <view class="box" style="border-bottom-width: 0;">
+      <text>生日</text>
+      <text class="sec">请选择 ></text>
+    </view>
+  </view>
+  <button bind:tap="tuichu">退出登录</button>
+</view>

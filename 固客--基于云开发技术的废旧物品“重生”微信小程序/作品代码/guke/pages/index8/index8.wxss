@@ -1,0 +1,261 @@
+/* pages/index7/index7.wxss */
+page {
+  background-color: #eee;
+}
+.ai1 image{
+  width: 400px;
+  height: 400px;
+  position: relative;
+  margin-top: -180px;
+  left: -13px;
+}
+.ai2{
+  position: relative;
+  margin-left: 3%;
+  margin-top: -100px;
+  margin-bottom: 25px;
+  width: 93%;
+  height: 220px;
+  box-shadow: 0rpx 5rpx 10rpx rgba(0, 0, 0, 0.3);
+  background-color: rgba(254, 254, 254, 0.85);
+  border-radius: 15px;
+}
+.ai2_1{
+  font-weight: bold;
+  position: relative;
+  top: 15px;
+  left: 15px;
+}
+.ai2_2{
+  color: rgb(204, 204, 204);
+  font-weight: bold;
+  font-size: 12px;
+  position: relative;
+  top: 15px;
+  left: 160px;
+}
+.ai2 image{
+  position: relative;
+  top: 17px;
+  left: 165px;
+  width: 13px;
+  height: 13px;
+}
+.ai2_3 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 10px;
+}
+.ai2_4 {
+  display: flex;
+  margin-left: -330px;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+.ai2_4 image {
+  width: 50px;
+  border-radius: 20rpx;
+  padding: 15rpx;
+}
+.ai2_3s {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 10px;
+  position: relative;
+  padding-left: 86px;
+  left: -86px;
+}
+.ai2_4s {
+  display: flex;
+  margin-left: -330px;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+.ai2_4s image {
+  width: 50px;
+  border-radius: 20rpx;
+}
+
+
+
+
+
+.ai3{
+  margin-left: 3%;
+  width: 93%;
+  height: 300px;
+  box-shadow: 0rpx 5rpx 10rpx rgba(0, 0, 0, 0.3);
+  background-color: #fff;
+  border-radius: 15px;
+}
+.ai3 image{
+  width: 15px;
+  height: 15px;
+  position: relative;
+  top: 0px;
+  left: 20px;
+}
+.ai3_0{
+  width: 60px;
+  height: 5px;
+  background-color:rgba(196,202,195);
+  position: relative;
+  top: 10px;
+  left: 150px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+.ai3_1{
+  position: relative;
+  top: 15px;
+  left: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.ai3_2{
+  width: 90px;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  position: relative;
+  top: -8px;
+  left: 170px;
+  font-size: 12px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  background-color: rgb(223, 223, 223);
+}
+.ai3_3{
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 15px;
+  margin-top: 5px;
+  margin-left: 3%;
+  width: 93%;
+}
+.ai3_4{
+  font-size: 16px;
+  position: relative;
+  top: -1px;
+  left: 35px;
+}
+.ai3_5{
+  font-size: 14px;
+  position: relative;
+  top: -20px;
+  left: 155px;
+}
+.ai3_6{
+  position: relative;
+  top: -38px;
+  left: 300px;
+}
+.ai3_7{
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 15px;
+  margin-top: -25px;
+  margin-left: 3%;
+  width: 93%;
+}
+.ai4_1 image{
+  width: 13px;
+  height: 20px;
+  position: relative;
+  top: -116px;
+  left: 25px;
+}
+.ai4_2{
+  position: relative;
+  top: -145px;
+  left: 45px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.ai4_3{
+  width: 100px;
+  height: 60px;
+  position: relative;
+  top: -130px;
+  left: 20px;
+  border: 1px solid white;
+  background-color: rgb(237,237,237);
+  border-radius: 10px;
+}
+.ai4_3 text{
+  color: rgb(118, 118, 118);
+  font-weight: bold;
+  position: relative;
+  top: 5px;
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  padding-top: 2px;
+  margin-top: 2px;
+}
+.ai4_4{
+  width: 100px;
+  height: 60px;
+  position: relative;
+  margin-top: -192px;
+  left: 135px;
+  border: 1px solid white;
+  background-color: rgb(107,218,152);
+  border-radius: 10px;
+}
+.ai4_4 text{
+  color: white;
+  font-weight: bold;
+  position: relative;
+  top: 5px;
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  padding-top: 2px;
+  margin-top: 2px;
+}
+.ai4_4 image{
+  position: relative;
+  top: -5px;
+  left: 85px;
+  width: 15px;
+  height: 15px;
+}
+.ai4_5{
+  width: 100px;
+  height: 60px;
+  position: relative;
+  margin-top: -62px;
+  left: 250px;
+  border: 1px solid white;
+  background-color: rgb(237,237,237);
+  border-radius: 10px;
+}
+.ai4_5 text{
+  color: rgb(118, 118, 118);
+  font-weight: bold;
+  position: relative;
+  top: 5px;
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  padding-top: 2px;
+  margin-top: 2px;
+}
+.ai5{
+  position: relative;
+  left: 90px;
+  margin-top: 20px;
+}
+.ai5 image{
+  width: 190px;
+  height: 40px;
+}
+.ai5 text{
+  position: relative;
+  top: -15px;
+  left: -125px;
+  color: white;
+}
